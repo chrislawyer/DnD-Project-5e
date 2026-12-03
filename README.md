@@ -7,7 +7,7 @@ This is a personal passion project created by me in 2012 for my D&D sessions to 
 ## Main Features
 
 - run combat [Details](#running-combat)
-- save between sessions [Details](#saving-and-restoring-encounter)
+- save between sessions [Details](#saving-and-restoring-encounters)
 - all data stored in csv files [Details](#data-files)
 - generate random encounters [Details](#generating-a-random-encounter)
 - generate random loot [Details](#random-loot-generation)

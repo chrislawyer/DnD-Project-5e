@@ -123,7 +123,7 @@ display trigger - prints the stats of all active trigger abiities\
 display stats - prints all stats of either the current actor or the given target argument\
 display [stat] - prints the specific stat given of either the current actor or the given target\
 Usage: d/display hp/order/trigger/stats/[stat] ([target])\
-Note: This command can also be used outside of an encounter to check player stats (TODO: link to noncombat version)
+Note: This command can also be used [outside of an encounter](#display-1) to check player stats
 
 #### move
 Displays the movespeed of the current actor or given actor\
@@ -156,7 +156,7 @@ Uses the specified ability given in the creature or player data table on the spe
 Usage: u/use [ability] ([target],[target2]...)\
 Note: targets are only optional for abilities that create a trigger\
 Note 2: self, allies, enemies, and all are all valid targets\
-Note 3: This command can also be used outside of combat to set up buffs before combat begins (TODO: link to noncombat version)
+Note 3: This command can also be used [outside of an encounter](#use-1) to set up buffs before combat begins
 
 #### scroll
 Uses the given ability from abilityData on the specified targets, assigning the Spell DC as appropriate for a spell scroll of that level\
@@ -495,13 +495,13 @@ Displays one or all of a given player's stats\
 display stats - prints all stats of the given player\
 display [stat] - prints the specific stat given of the given player\
 Usage: d/display stats/[stat] [player]\
-Note: This command can also be used inside of an encounter to check various encounter information (TODO: link to combat version)
+Note: This command can also be used [inside of an encounter](#display) to check various encounter information
 
 #### use
 Uses the player's specified ability on the specified targets\
 Usage: u/use [ability] ([target],[target2]...)\
 Note: targets are only optional for abilities that create a trigger\
-Note 2: This command can also be used inside of combat (TODO: link to combat version)
+Note 2: This command can also be used [inside of an encounter](#use)
 
 ### Player-Exclusive Commands
 

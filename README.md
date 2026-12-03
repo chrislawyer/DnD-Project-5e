@@ -42,16 +42,16 @@ The 'random' command will return a random item from the given list "Class Data.c
 Typing the command 'casino' will open the casino section of the app. Hitting the enter key or entering the commands 'done' or 'leave' will return to the main section of the app.
 
 This app currently has 8 casino-style games that can be run to entertain the players should they have the desire to do some gambling:
-- Roulette
-- High-Low
-- Slots
-- 21 (dice-based blackjack)
-- Gyp (a variation of craps)
-- Dragon's Hoard
-- Hand of Fate
-- Faerun Keep 'Em (dice-based texas hold 'em)
+- [Roulette](#roulette)
+- [High-Low](#high-low)
+- [Slots](#slots)
+- [21](#21) (dice-based blackjack)
+- [Gyp](#gyp) (a variation of craps)
+- [Dragon's Hoard](#dragons-hoard)
+- [Hand of Fate](#hand-of-fate)
+- [Faerûn Keep 'Em](#faerûn-keep-em) (dice-based texas hold 'em)
 
-Detailed descriptions of the games can be found in the help documentation, or by using the 'help' command along with the name of the game. The three table games that have rounds of betting and secret rolls to simulate cards (Dragon's Hoard, Hand of Fate, and Faerun Keep 'Em), have a similar set of features such as random NPC generation to fill the table, the ability to gain or conceal information with Insight and Deception checks respectively, and a set of commands for raising, folding, calling, checking the pot, adding or removing NPCs to the table, and seeing who is at the table. The DM controls the NPC's betting decisions. The app automatically tracks whose turn it is to bet, how much is required to be bet to continue playing the hand, what players are still active in the hand, the money in the pot, and which player has the winning hand.
+Detailed descriptions of the games can be found in the [help documentation](#casino-games-details), or by using the 'help' command along with the name of the game. The three table games that have rounds of betting and secret rolls to simulate cards (Dragon's Hoard, Hand of Fate, and Faerun Keep 'Em), have a similar set of features such as random NPC generation to fill the table, the ability to gain or conceal information with Insight and Deception checks respectively, and a set of commands for raising, folding, calling, checking the pot, adding or removing NPCs to the table, and seeing who is at the table. The DM controls the NPC's betting decisions. The app automatically tracks whose turn it is to bet, how much is required to be bet to continue playing the hand, what players are still active in the hand, the money in the pot, and which player has the winning hand.
 
 ## Documentation
 
@@ -505,4 +505,69 @@ Note 2: This command can also be used [inside of an encounter](#use)
 
 ### Player-Exclusive Commands
 
-### Casino Commands
+### Casino Games Details
+
+#### Roulette
+Follows the rules and payouts of a traditional double-zero roulette game.\
+Any number of bets may be made before the roulette is spun, and their amounts must be declared in advance.\
+The valid bet types are a single number, 'high', 'low', 'red', 'black', 'green', 'even', 'odd', or 'dozen1'/'dozen2'/'dozen3'.\
+Payouts: single number - 35:1, green - 17:1, dozen1/2/3 - 2:1, and high/low/red/black/even/odd - 1:1\
+
+#### High-Low
+A simple game in which the player places a bet in advance. The dealer rolls a d20, and the player must guess whether the next roll will be higher or lower than the first roll.\
+The player wins if the guess is correct and loses if the rolls are the same.\
+The payout for winning is 1:3\
+
+#### Slots
+Simulates slots using dice. The player must pay 7 gold to play.\
+3d6 is rolled to simulate the slots, and payouts are given based on the result.\
+If no dice match, the player wins gold equal to the highest number rolled.\
+If two dice match, the player wins gold equal to the total of the matching dice.\
+If all three dice match, the player wins gold equal to double the total of the dice.\
+If 666 is rolled, the player wins 100 gold!\
+
+#### 21
+A dice simulation of blackjack.\
+Each player places a bet before cards are dealt. The dealer rolls 2d12 and reveals one result.\
+The players then roll 2d12 and may roll any number of additional d12s. Going over 21 is a bust and is a loss for the player.\
+11s and 12s count as 10s, and 1s may count as 1 or 11.\
+Getting a 21 on the opening hand results in a 1.5:1 payout unless the dealer also gets 21.\
+The player wins if they do not bust and have a hand higher than the dealer's or the dealer busts.\
+The payout for winning is 1:1\
+If it is a tie, the bet is not lost\
+
+#### Gyp
+A simple dice-rolling game.\
+The player places a bet and then rolls 2d6. If the result is 7 or 12, the player wins.\
+Otherwise, the player loses unless they double their bet to roll another d6 and try to reach 7 or 12.\
+The payout for winning is 2:1\
+
+#### Dragon's Hoard
+Dragon's Hoard is a dice-rolling table game with 3 rounds of betting.\
+Each player rolls 4d6 in secret followed by a round of betting.\
+After each round of betting, except the final round, a d6 is rolled and any dice rolled that match this number do not count toward the total.\
+Then all dice are revealed. The player that has not folded with the highest total wins.\
+Along the way, players can use deception to bluff, insight to read other players, and sleight of hand to try to cheat.\
+Note: the casino takes 10% of every pot\
+
+#### Hand of Fate
+Hand of Fate is a dice-rolling table game with 3 rounds of betting.\
+Initially, each player rolls a d8 in secret followed by a d6, then a d4 after each round of betting.\
+After each roll, there is a round of betting. The player with the highest total wins.\
+Along the way, players can use deception to bluff, insight to read other players, and sleight of hand to try to cheat.\
+Note: the casino takes 10% of every pot\
+
+#### Faerûn Keep 'Em
+Faerûn Keep 'Em is a dice-based simulation of Texas Hold 'Em.\
+The dice rolled are d12s.\
+Flop = Flip, Turn = Twist, River = Stream\
+Best to worst hands are as follows (note that a straight beats a full house as it is harder to achieve with dice):
+- Royal Straight (12-11-10-9-8)
+- Five-of-a-Kind (all 5 dice are the same number)
+- Four-of-a-Kind (4 of the dice are the same number)
+- Straight (all 5 dice are consecutive values, 3-4-5-6-7, for example)
+- Full House (a three-of-a-kind of one number plus a pair of another)
+- Three-of-a-Kind (3 of the dice are the same number)
+- Two Pairs (2 pairs of different numbers)
+- One Pair (2 of the dice are the same number)
+- No Hand (all dice are different numbers and do not form a straight)

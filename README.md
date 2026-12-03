@@ -460,9 +460,9 @@ Usage: loot [roll]
 Prints detailed information about an armor or weapon\
 Usage: info [weapon/armor]
 
-#### hit
-Used with 'box' to generate a random item with better odds of receiving higher-tier items and items with enchantments\
-Usage: hit box
+#### hitbox
+Generates a random item with better odds of receiving higher-tier items and items with enchantments\
+Usage: hitbox
 
 #### weather
 Generates a random weather condition based on the table in the Dungeon Master's Guide\

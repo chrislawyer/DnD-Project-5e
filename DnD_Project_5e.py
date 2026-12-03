@@ -9610,9 +9610,9 @@ def help(str,combat):
         elif (str == 'info'):
             print("info - prints detailed information about an armor or weapon")
             print("Usage: info [weapon/armor]")
-        elif (str == 'hit'):
-            print("hit - used with box to generate a random item")
-            print("Usage: hit box")
+        elif (str == 'hitbox'):
+            print("hitbox - generates a random item")
+            print("Usage: hitbox")
         elif (str == 'weather'):
             print("weather - generates a random weather condition based on the table in the DM guide")
             print("Usage: weather")
@@ -9636,11 +9636,11 @@ def help(str,combat):
             print("Note: the optional field argument will have the program display information about the specific field given")
         elif (str == ''):
             print("The full list of commands is:")
-            print("test, player, casino, load, create, battleroyale, random, encounter, loot, info, hit box, weather, setlvls, find, addparty, format, jump, react, same, skip, display, move, spell, spelllist, open, back, melee, ranged, fob, use, scroll, trigger, flank, recklessattack, am, ar, dm, dr, sneakattack, surpriseattack, greatweaponmaster, sharpshooter, aoo, attack, damage, roll, grapple, escape, aid, dodge, shove, rage, dispel, turn, adv, dis, dropconcentration, buff, dot, cc, prone, stand, heal, kill, add, mc, abilities, sethp, addtemphp, str, dex, con, int, wis, cha, addmisc, editmisc, delmisc, done, help")
+            print("test, player, casino, load, create, battleroyale, random, encounter, loot, info, hitbox, weather, setlvls, find, addparty, format, jump, react, same, skip, display, move, spell, spelllist, open, back, melee, ranged, fob, use, scroll, trigger, flank, recklessattack, am, ar, dm, dr, sneakattack, surpriseattack, greatweaponmaster, sharpshooter, aoo, attack, damage, roll, grapple, escape, aid, dodge, shove, rage, dispel, turn, adv, dis, dropconcentration, buff, dot, cc, prone, stand, heal, kill, add, mc, abilities, sethp, addtemphp, str, dex, con, int, wis, cha, addmisc, editmisc, delmisc, done, help")
         else:
             print("Command", str, "not found")
             print("The full list of commands is:")
-            print("test, player, casino, load, create, battleroyale, random, encounter, loot, info, hit box, weather, setlvls, find, addparty, format, jump, react, same, skip, display, move, spell, spelllist, open, back, melee, ranged, fob, use, scroll, trigger, flank, recklessattack, am, ar, dm, dr, sneakattack, surpriseattack, greatweaponmaster, sharpshooter, aoo, attack, damage, roll, grapple, escape, aid, dodge, shove, rage, dispel, turn, adv, dis, dropconcentration, buff, dot, cc, prone, stand, heal, kill, add, mc, abilities, sethp, addtemphp, str, dex, con, int, wis, cha, addmisc, editmisc, delmisc, done, help")
+            print("test, player, casino, load, create, battleroyale, random, encounter, loot, info, hitbox, weather, setlvls, find, addparty, format, jump, react, same, skip, display, move, spell, spelllist, open, back, melee, ranged, fob, use, scroll, trigger, flank, recklessattack, am, ar, dm, dr, sneakattack, surpriseattack, greatweaponmaster, sharpshooter, aoo, attack, damage, roll, grapple, escape, aid, dodge, shove, rage, dispel, turn, adv, dis, dropconcentration, buff, dot, cc, prone, stand, heal, kill, add, mc, abilities, sethp, addtemphp, str, dex, con, int, wis, cha, addmisc, editmisc, delmisc, done, help")
 
 def startRollMode():
     
@@ -9878,7 +9878,7 @@ while True:
     elif ((rawInput[0] == 'sl' or rawInput[0] == 'spl' or rawInput[0] == 'spelllist') and (numArgs == 2 or numArgs == 3)):
         SpellUtil.printSpellList(rawInput[1].split(','),DnDUtil.getInt(rawInput[2]) if numArgs == 3 else -1)
 
-    elif (rawInput[0] == 'hit' and numArgs == 2 and rawInput[1] == 'box'):
+    elif (rawInput[0] == 'hitbox' and numArgs == 1):
         hitBox()
 
     elif (rawInput[0] == 'weather'):

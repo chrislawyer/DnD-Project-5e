@@ -7,7 +7,7 @@ This is a personal passion project created by me in 2012 for my D&D sessions to 
 ## Main Features
 
 - run combat [Details](#running-combat)
-- save between sessions [Details](#saving-encounter)
+- save between sessions [Details](#saving-and-restoring-encounter)
 - all data stored in csv files [Details](#data-files)
 - generate random encounters [Details](#generating-a-random-encounter)
 - generate random loot [Details](#random-loot-generation)
@@ -19,7 +19,9 @@ This is a personal passion project created by me in 2012 for my D&D sessions to 
 
 ### Running Combat
 
-### Saving Encounters
+### Saving and Restoring Encounters
+
+After every action, all relevant encounter data automatically is saved to the file 'Encounter.json'. If the app is closed during an encounter, the [load command](#load), can be used to restore the encounter to its previously saved state. This means all actors with any effects, statuses, conditions, and damage will be restored as well as the turn order, and whose turn it current is.
 
 ### Data Files
 

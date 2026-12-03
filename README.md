@@ -33,15 +33,15 @@ After every action, all relevant encounter data automatically is saved to the fi
 
 ### Opening a Bookmark
 
-Using the 'open' (or 'o') command, it is possible to search for any bookmark that has been defined in "Bookmark Data.csv" which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.
+Using the [open command](#open), it is possible to search for any bookmark that has been defined in "Bookmark Data.csv" which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.
 
 ### Rolling on Custom Random Tables
 
-The 'random' command will return a random item from the given list "Class Data.csv". There are currently 120 random tables ranging from NPCs traits, urban encounters, taverns, and traps to various loot items such as enchantments, potions, gems, ans valuable art pieces. For example, `random feat` will return a random feat and `random spell5` will return a random 5th level spell. The loot system and a number of other commands that generate various random things make heavy use of the lists in this file. 
+The [random command](#random) will return a random item from the given list "Class Data.csv". There are currently 120 random tables ranging from NPCs traits, urban encounters, taverns, and traps to various loot items such as enchantments, potions, gems, ans valuable art pieces. For example, `random feat` will return a random feat and `random spell5` will return a random 5th level spell. The loot system and a number of other commands that generate various random things make heavy use of the lists in this file. 
 
 ### Casino Overview
 
-Typing the command 'casino' will open the casino section of the app. Hitting the enter key or entering the commands 'done' or 'leave' will return to the main section of the app. Entering the name of a game will play the game. Dragon's Hoard, Hand of Fate, and Faerûn Keep 'Em can be abbreviated as 'dh', 'hof', and 'fke' respectively.
+Using the [casino command](#casino) will open the casino section of the app. Hitting the enter key or entering the commands 'done' or 'leave' will return to the main section of the app. Entering the name of a game will play the game. Dragon's Hoard, Hand of Fate, and Faerûn Keep 'Em can be abbreviated as 'dh', 'hof', and 'fke' respectively.
 
 This app currently has 8 casino-style games that can be run to entertain the players should they have the desire to do some gambling:
 - [Roulette](#roulette)
@@ -124,7 +124,7 @@ Best to worst hands are as follows (note that a straight beats a full house as i
 
 ## Documentation
 
-Below is documentation for every available command in the app along with a description and example of how to use it. Each of these descriptions is also available within the app using the 'help' command followed by the name of the command. Most commands have a shorthand to make typing them faster which, is denoted by a '/' in the usage line. For example, the "dropconcentration" command can also be executed by typing simply `dc`. Any word in the usage description enclosed in square brackets is a variable and any text enclosed in parenthesis is optional.
+Below is documentation for every available command in the app along with a description and example of how to use it. Each of these descriptions is also available within the app using the [help command](#help) followed by the name of the command. Most commands have a shorthand to make typing them faster which, is denoted by a '/' in the usage line. For example, the "dropconcentration" command can also be executed by typing simply `dc`. Any word in the usage description enclosed in square brackets is a variable and any text enclosed in parenthesis is optional.
 
 ### Universal Commands
 

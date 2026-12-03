@@ -61,12 +61,12 @@ Detailed descriptions of the games can be found below in [Casino Games Details](
 Follows the rules and payouts of a traditional double-zero roulette game.\
 Any number of bets may be made before the roulette is spun, and their amounts must be declared in advance.\
 The valid bet types are a single number, 'high', 'low', 'red', 'black', 'green', 'even', 'odd', or 'dozen1'/'dozen2'/'dozen3'.\
-Payouts: single number - 35:1, green - 17:1, dozen1/2/3 - 2:1, and high/low/red/black/even/odd - 1:1\
+Payouts: single number - 35:1, green - 17:1, dozen1/2/3 - 2:1, and high/low/red/black/even/odd - 1:1
 
 #### High-Low
 A simple game in which the player places a bet in advance. The dealer rolls a d20, and the player must guess whether the next roll will be higher or lower than the first roll.\
 The player wins if the guess is correct and loses if the rolls are the same.\
-The payout for winning is 1:3\
+The payout for winning is 1:3
 
 #### Slots
 Simulates slots using dice. The player must pay 7 gold to play.\
@@ -74,7 +74,7 @@ Simulates slots using dice. The player must pay 7 gold to play.\
 If no dice match, the player wins gold equal to the highest number rolled.\
 If two dice match, the player wins gold equal to the total of the matching dice.\
 If all three dice match, the player wins gold equal to double the total of the dice.\
-If 666 is rolled, the player wins 100 gold!\
+If 666 is rolled, the player wins 100 gold!
 
 #### 21
 A dice simulation of blackjack.\
@@ -613,16 +613,16 @@ Usage: table
 
 #### leave
 Exits the current table game and returns to the main casino menu.\
-Usage: leave
+Usage: leave\
 Note: can only be used between hands of table games
 
 #### add
 Adds an NPC or player to the table.\
-Usage: add p/player/n/npc
+Usage: add p/player/n/npc\
 Note: can only be used between hands of table games
 
 #### remove
 Removes an actor from the table.\
 Usage: remove ([actor])\
-Note: if no name is given, you will be presented with a list of options
+Note: if no name is given, you will be presented with a list of options\
 Note 2: can only be used between hands of table games

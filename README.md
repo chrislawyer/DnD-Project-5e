@@ -82,13 +82,13 @@ The players then roll 2d12 and may roll any number of additional d12s. Going ove
 Getting a 21 on the opening hand results in a 1.5:1 payout unless the dealer also gets 21.\
 The player wins if they do not bust and have a hand higher than the dealer's or the dealer busts.\
 The payout for winning is 1:1\
-If it is a tie, the bet is not lost\
+If it is a tie, the bet is not lost
 
 #### Gyp
 A simple dice-rolling game.\
 The player places a bet and then rolls 2d6. If the result is 7 or 12, the player wins.\
 Otherwise, the player loses unless they double their bet to roll another d6 and try to reach 7 or 12.\
-The payout for winning is 2:1\
+The payout for winning is 2:1
 
 #### Dragon's Hoard
 Dragon's Hoard is a dice-rolling table game with 3 rounds of betting.\
@@ -96,14 +96,14 @@ Each player rolls 4d6 in secret followed by a round of betting.\
 After each round of betting, except the final round, a d6 is rolled and any dice rolled that match this number do not count toward the total.\
 Then all dice are revealed. The player that has not folded with the highest total wins.\
 Along the way, players can use deception to bluff, insight to read other players, and sleight of hand to try to cheat.\
-Note: the casino takes 10% of every pot\
+Note: the casino takes 10% of every pot
 
 #### Hand of Fate
 Hand of Fate is a dice-rolling table game with 3 rounds of betting.\
 Initially, each player rolls a d8 in secret followed by a d6, then a d4 after each round of betting.\
 After each roll, there is a round of betting. The player with the highest total wins.\
 Along the way, players can use deception to bluff, insight to read other players, and sleight of hand to try to cheat.\
-Note: the casino takes 10% of every pot\
+Note: the casino takes 10% of every pot
 
 #### Faerûn Keep 'Em
 Faerûn Keep 'Em is a dice-based simulation of Texas Hold 'Em.\

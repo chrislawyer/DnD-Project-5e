@@ -17,29 +17,29 @@ This is a personal passion project created by me in 2012 for my D&D sessions to 
 - casino games [Details](#casino-games)
 - documentation [Details](#documentation)
 
-### Running Combat
+## Running Combat
 
 ### Saving and Restoring Encounters
 
 After every action, all relevant encounter data automatically is saved to the file 'Encounter.json'. If the app is closed during an encounter, the [load command](#load), can be used to restore the encounter to its previously saved state. This means all actors with any effects, statuses, conditions, and damage will be restored as well as the turn order, and whose turn it current is.
 
-### Data Files
+## Data Files
 
-### Generating a Random Encounter
+## Generating a Random Encounter
 
-### Random Loot Generation
+## Random Loot Generation
 
-### Using the App as a Player
+## Using the App as a Player
 
-### Opening a Bookmark
+## Opening a Bookmark
 
 Using the [open command](#open), it is possible to search for any bookmark that has been defined in "Bookmark Data.csv" which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.
 
-### Rolling on Custom Random Tables
+## Rolling on Custom Random Tables
 
 The [random command](#random) will return a random item from the given list "Class Data.csv". There are currently 120 random tables ranging from NPCs traits, urban encounters, taverns, and traps to various loot items such as enchantments, potions, gems, ans valuable art pieces. For example, `random feat` will return a random feat and `random spell5` will return a random 5th level spell. The loot system and a number of other commands that generate various random things make heavy use of the lists in this file. 
 
-### Casino Overview
+## Casino Overview
 
 Using the [casino command](#casino) will open the casino section of the app. Hitting the enter key or entering the commands 'done' or 'leave' will return to the main section of the app. Entering the name of a game will play the game. Dragon's Hoard, Hand of Fate, and Faerûn Keep 'Em can be abbreviated as 'dh', 'hof', and 'fke' respectively.
 

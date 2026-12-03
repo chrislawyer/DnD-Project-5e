@@ -51,7 +51,7 @@ This app currently has 8 casino-style games that can be run to entertain the pla
 - [Hand of Fate](#hand-of-fate)
 - [Faerûn Keep 'Em](#faerûn-keep-em) (dice-based texas hold 'em)
 
-Detailed descriptions of the games can be found below in [Casino Games Details](#casino-games-details), or by using the 'help' command along with the name of the game. The three table games that have rounds of betting and secret rolls to simulate cards (Dragon's Hoard, Hand of Fate, and Faerun Keep 'Em), have a similar set of features such as random NPC generation to fill the table, the ability to gain or conceal information with Insight and Deception checks respectively, and a set of commands for raising, folding, calling, checking the pot, adding or removing NPCs to the table, and seeing who is at the table. The DM controls the NPC's betting decisions. The app automatically tracks whose turn it is to bet, how much is required to be bet to continue playing the hand, what players are still active in the hand, the money in the pot, and which player has the winning hand.
+Detailed descriptions of the games can be found below in [Casino Games Details](#casino-games-details), or by using the 'help' command along with the name of the game. The three table games that have rounds of betting and secret rolls to simulate cards (Dragon's Hoard, Hand of Fate, and Faerun Keep 'Em), have a similar set of features such as random NPC generation to fill the table, the ability to gain or conceal information with Insight and Deception checks respectively, and a [set of commands](#casino-commands) for raising, folding, calling, checking the pot, adding or removing NPCs to the table, and seeing who is at the table. The DM controls the NPC's betting decisions. The app automatically tracks whose turn it is to bet, how much is required to be bet to continue playing the hand, what players are still active in the hand, the money in the pot, and which player has the winning hand.
 
 ### Casino Games Details
 
@@ -573,3 +573,54 @@ Note 2: This command can also be used [inside of an encounter](#use)
 ### Player-Exclusive Commands
 
 ### Casino Commands
+
+#### bet
+Places a bet with the given amount. The bet must meet or exceed the highest bet for that round.\
+Usage: b/bet [amount]
+
+#### call
+Matches the current bet.\
+Usage: c/call\
+Note: pressing enter without inputting a command will perform a call
+
+#### raise
+Calls the current highest bet and raises it by a given amount.\
+Usage: r/raise [amount]
+
+#### fold
+Forfeits the hand.\
+Usage: f/fold
+
+#### insight
+Makes an insight check against a particular actor to gain knowledge about their hand.\
+Usage: ins/insight [actor]\
+Note: the NPC's number may be given in place of their name
+
+#### pot
+Checks how much gold is in the pot.\
+Usage: pot
+
+#### display
+Displays data for the given NPC or the current NPC.\
+Usage: d/display ([NPCName])\
+Note: the NPC's number may be given in place of their name
+
+#### table
+Displays the data for the current table.\
+Usage: table
+
+#### leave
+Exits the current table game and returns to the main casino menu.\
+Usage: leave
+Note: can only be used between hands of table games
+
+#### add
+Adds an NPC or player to the table.\
+Usage: add p/player/n/npc
+Note: can only be used between hands of table games
+
+#### remove
+Removes an actor from the table.\
+Usage: remove ([actor])\
+Note: if no name is given, you will be presented with a list of options
+Note 2: can only be used between hands of table games

@@ -27,6 +27,50 @@ After every action, all relevant encounter data automatically is saved to the fi
 
 ## Generating a Random Encounter
 
+Random encounters can be generated in two ways: using the [encounter command](#encounter) or the [auto command](#auto). The encounters generated will always scale with the average level of the party, following the encounter building rules in the Dungeon Master's Guide, and you will be given the choice of its difficulty between Easy, Medium, Hard, Deadly, or Random.\ 
+The encounter command is useful for generating encounters based on environment. The environment of each creature can be found in the 'Environments' column of the creature data file. Some common environments include arctic, coast, desert, forest, plains, hills, mountain, swamp, cave, ocean, city, and a number of planes. For example, if we want to generate a random encounter of medium difficulty in the arctic environment excluding creatures from other planes for our party with an average level of 12, we would enter the command `e arctic`, choose the third option "Medium" for the difficulty, and say "no" to the prompt asking if extraplanar creatures should be included. The app will then present this list of options for encounters:
+- 1 adultwhitedragon (CR 13)
+- 3-4 fleshgolem (CR 5)
+- 2 frostgiant (CR 8)
+- 5-6 helmedhorror (CR 4)
+- 3 mammoth (CR 6)
+- 7-8 manticore (CR 3)
+- 5-6 orcwarchief (CR 4)
+- 3-4 revenant (CR 5)
+- 3-4 troll (CR 5)
+- 7-8 veteran (CR 3)
+- 3-4 werebear (CR 5)
+- 7-8 winterwolf (CR 3)
+- 7-8 yeti (CR 3)
+- 3-4 youngremorhaz (CR 5)
+- 3 youngwhitedragon (CR 6)
+- 2 shoosuva (CR 8)
+- 5-6 warlockofthearchfey (CR 4)
+- 3 warlockofthegreatoldone (CR 6)
+
+The auto command is useful when you already know which creatures you want in an encounter, but don't know how many of each to include. For example, if we wanted to generate a hard difficulty encounter for our 12th level party using yetis, winter wolves, and frost giants, we would enter the command `auto frostgiant,winterwolf,yeti` and choose Hard as the difficulty and be presented a list of every possible valid combination of these creatures for our party, which looks like this:
+
+Option 1: Random\
+Option 2: frostgiant:1|winterwolf:1|yeti:5 (Hard)\
+Option 3: frostgiant:1|winterwolf:2|yeti:4 (Hard)\
+Option 4: frostgiant:1|winterwolf:3|yeti:3 (Hard)\
+Option 5: frostgiant:1|winterwolf:4|yeti:2 (Hard)\
+Option 6: frostgiant:1|winterwolf:5|yeti:1 (Hard)\
+Option 7: frostgiant:1|winterwolf:1|yeti:6 (Hard)\
+Option 8: frostgiant:1|winterwolf:2|yeti:5 (Hard)\
+Option 9: frostgiant:1|winterwolf:3|yeti:4 (Hard)\
+Option 10: frostgiant:1|winterwolf:4|yeti:3 (Hard)\
+Option 11: frostgiant:1|winterwolf:5|yeti:2 (Hard)\
+Option 12: frostgiant:1|winterwolf:6|yeti:1 (Hard)\
+Option 13: frostgiant:2|winterwolf:1|yeti:1 (Hard)\
+Option 14: frostgiant:2|winterwolf:1|yeti:2 (Hard)\
+Option 15: frostgiant:2|winterwolf:2|yeti:1 (Hard)\
+Option 16: frostgiant:2|winterwolf:1|yeti:3 (Hard)\
+Option 17: frostgiant:2|winterwolf:2|yeti:2 (Hard)\
+Option 18: frostgiant:2|winterwolf:3|yeti:1 (Hard)
+
+There is also an "All" difficulty option which will display every possible combintation across all four difficulty levels.
+
 ## Random Loot Generation
 
 ## Using the App as a Player

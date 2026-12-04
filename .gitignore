@@ -13,5 +13,8 @@
 # ignore the Envirnment Data as it is only used for testing purposes
 Environment Data.csv
 
+# ignore the 2024 Bookmark Data as it is currently out of the scope of this project 
+Bookmark Data 2024.csv
+
 # ignore the file containing old code no longer in use
 Depricated_Code.py

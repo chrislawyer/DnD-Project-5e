@@ -70,7 +70,7 @@ Option 16: frostgiant:2|winterwolf:1|yeti:3 (Hard)\
 Option 17: frostgiant:2|winterwolf:2|yeti:2 (Hard)\
 Option 18: frostgiant:2|winterwolf:3|yeti:1 (Hard)
 
-Choosing any of theese options will create the encounter with the appropriate number of creatures. So choosing option 11 would create an encounter consisting of 1 frost giant, 5 winter wolves, and 2 yetis. There is also an "All" difficulty option which will display every possible combintation across all four difficulty levels.
+Choosing any of theese options will create the encounter with the appropriate number of creatures. So choosing option 11 would create an encounter consisting of 1 frost giant, 5 winter wolves, and 2 yetis. There is also an "All" difficulty option which will display every possible combination across all four difficulty levels.
 
 ## Random Loot Generation
 

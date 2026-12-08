@@ -18,11 +18,15 @@ import PDFUtil
 import CasinoGames
 from functools import reduce
 
-PLAYER_FILE = 'Player Data 12.csv'
-CREATURE_FILE = 'Creature Data.csv'
-LAIR_FILE = 'Lair Data.csv'
-CLASS_FILE = 'Class Data.csv'
-LOOT_FILE = 'Loot Data.csv'
+PLAYER_DATA_PATH = 'Player Data/'
+
+PLAYER_FILE = PLAYER_DATA_PATH + 'Player Data 12.csv'
+
+CREATURE_FILE = DnDUtil.APP_DATA_PATH + 'Creature Data.csv'
+LAIR_FILE = DnDUtil.APP_DATA_PATH + 'Lair Data.csv'
+CLASS_FILE = DnDUtil.APP_DATA_PATH + 'Class Data.csv'
+LOOT_FILE = DnDUtil.APP_DATA_PATH + 'Loot Data.csv'
+
 ENCOUNTER_FILE = 'Encounter.json'
 TEST_ENCOUNTER_FILE = 'Test Encounter.json'
 BLACKSMITH_OUTPUT_FILE = 'Blacksmith.txt'
@@ -9670,7 +9674,6 @@ def startCasinoMode():
     CasinoGames.main()
     
 # playerData is a dictionary of dictionaries, where each key is a player name and each value is the player's data
-PLAYER_FILE = 'Player Data/' + PLAYER_FILE
 playerData = {}
 encounter = {}
 triggerData = {}

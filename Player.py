@@ -8,7 +8,9 @@ import SpellUtil
 import Spells
 import PDFUtil
 
-CHARACTER_FILE = 'Character Data/Character Data.csv'
+CHARACTER_DATA_PATH = 'Character Data/'
+
+CHARACTER_FILE = CHARACTER_DATA_PATH + 'Character Data.csv'
 
 Player = ''
 PlayerData = {}

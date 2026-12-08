@@ -1,8 +1,8 @@
 import csv
 import DnDUtil
 
-ABILITY_FILE = 'Ability Data.csv'
-SPELL_LIST_FILE = 'Spell List Data.csv'
+ABILITY_FILE = DnDUtil.APP_DATA_PATH + 'Ability Data.csv'
+SPELL_LIST_FILE = DnDUtil.APP_DATA_PATH + 'Spell List Data.csv'
 
 def inputSpellLevel(spellName,baseLevel):
 

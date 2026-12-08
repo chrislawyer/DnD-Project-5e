@@ -6,6 +6,8 @@ try:
 except ImportError:
     pass
 
+APP_DATA_PATH = 'App Data/'
+
 def getInt(rawInput):
 
     while (True):

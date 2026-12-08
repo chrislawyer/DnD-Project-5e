@@ -3,9 +3,9 @@ from copy import copy
 
 import DnDUtil
 
-ABILITY_FILE = 'Ability Data.csv'
-WEAPON_FILE = 'Weapon Data.csv'
-ARMOR_FILE = 'Armor Data.csv'
+ABILITY_FILE = DnDUtil.APP_DATA_PATH + 'Ability Data.csv'
+WEAPON_FILE = DnDUtil.APP_DATA_PATH + 'Weapon Data.csv'
+ARMOR_FILE = DnDUtil.APP_DATA_PATH + 'Armor Data.csv'
 
 def parseMoveData(moveData):
 

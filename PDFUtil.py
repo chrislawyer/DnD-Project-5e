@@ -8,7 +8,9 @@ PDF_READER_EXE_FILE = "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\Acrobat.ex
 PDF_RULES_PATH = "C:\\Users\\Fya Masta\\Documents\\Chris Lawyer\\DnD\\5\\Rules and References\\"
 PDF_ADVENTURES_PATH = "C:\\Users\\Fya Masta\\Documents\\Chris Lawyer\\DnD\\5\\Adventures\\"
 PDF_2024_PATH = "2024 Core Books\\"
-BOOKMARK_FILE = "Bookmark Data 2024.csv" if USE_2024_RULES else "Bookmark Data.csv"
+
+BOOKMARK_FILE = DnDUtil.APP_DATA_PATH + ("Bookmark Data 2024.csv" if USE_2024_RULES else "Bookmark Data.csv")
+
 PHB_FILE = "Player's Handbook.pdf"
 DMG_FILE = "Dungeon Master's Guide.pdf"
 MM_FILE = "Monster Manual.pdf"

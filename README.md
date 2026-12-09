@@ -25,6 +25,44 @@ After every action, all relevant encounter data automatically is saved to the fi
 
 ## Data Files
 
+There are 11 .csv files described below that provide the app with various data that can be easily edited outside of the app:
+- [Player Data.csv](#player-data): all data pertaining to DM's player characters
+- [Creature Data.csv](#creature-data): all data pertaining to creatures and monsters
+- [Character Data.csv](#character-data): all data pertaining to personal player characters
+- [Ability Data.csv](#ability-data): all data pertaining to spells and various other monster and player abilities
+- [Lair Data.csv](#lair-data): all data pertaining to monsters' lairs and their abilities
+- [Bookmark Data.csv](#bookmark-data): all data pertaining to bookmarks
+- [Spell List Data.csv](#spell-list-data): all data pertaining to which classes  and subclasses have access to which spells
+- [Class Data.csv](#class-data): a large list of tables used for randomization
+- [Armor Data.csv](#armor-data): all data pertaining to every equippable armor
+- [Weapon Data.csv](#weapon-data): all data pertaining to every equippable weapon
+- [Loot Data.csv](#loot-data): all data pertaining to random loot drops
+
+Each data file's section contains an overview of how its data is used in the app as well as what data is contained within the file. 
+
+### Player Data
+
+### Creature Data
+
+### Character Data
+
+### Ability Data
+
+### Lair Data
+
+### Bookmark Data
+
+### Spell List Data
+
+### Class Data
+
+### Armor Data
+
+### Weapon Data
+
+### Loot Data
+
+
 ## Generating a Random Encounter
 
 Random encounters can be generated in two ways: using the [encounter command](#encounter) or the [auto command](#auto). The encounters generated will always scale with the average level of the party, following the encounter building rules in the Dungeon Master's Guide, and you will be given the choice of its difficulty between Easy, Medium, Hard, Deadly, or Random.

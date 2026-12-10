@@ -26,21 +26,41 @@ After every action, all relevant encounter data automatically is saved to the fi
 ## Data Files
 
 There are 11 .csv files described below that provide the app with various data that can be easily edited outside of the app:
-- [Player Data.csv](#player-data): all data pertaining to DM's player characters
-- [Creature Data.csv](#creature-data): all data pertaining to creatures and monsters
-- [Character Data.csv](#character-data): all data pertaining to personal player characters
-- [Ability Data.csv](#ability-data): all data pertaining to spells and various other monster and player abilities
-- [Lair Data.csv](#lair-data): all data pertaining to monsters' lairs and their abilities
-- [Bookmark Data.csv](#bookmark-data): all data pertaining to bookmarks
-- [Spell List Data.csv](#spell-list-data): all data pertaining to which classes  and subclasses have access to which spells
-- [Class Data.csv](#class-data): a large list of tables used for randomization
-- [Armor Data.csv](#armor-data): all data pertaining to every equippable armor
-- [Weapon Data.csv](#weapon-data): all data pertaining to every equippable weapon
-- [Loot Data.csv](#loot-data): all data pertaining to random loot drops
+- [**Player Data.csv**](#player-data): all data pertaining to DM's player characters
+- [**Creature Data.csv**](#creature-data): all data pertaining to creatures and monsters
+- [**Character Data.csv**](#character-data): all data pertaining to personal player characters
+- [**Ability Data.csv**](#ability-data): all data pertaining to spells and various other monster and player abilities
+- [**Lair Data.csv**](#lair-data): all data pertaining to monsters' lairs and their abilities
+- [**Bookmark Data.csv**](#bookmark-data): all data pertaining to bookmarks
+- [**Spell List Data.csv**](#spell-list-data): all data pertaining to which classes  and subclasses have access to which spells
+- [**Class Data.csv**](#class-data): a large list of tables used for randomization
+- [**Armor Data.csv**](#armor-data): all data pertaining to every equippable armor
+- [**Weapon Data.csv**](#weapon-data): all data pertaining to every equippable weapon
+- [**Loot Data.csv**](#loot-data): all data pertaining to random loot drops
 
-Each data file's section contains an overview of how its data is used in the app as well as what data is contained within the file. 
+Each data file's section contains an overview of how its data is used in the app as well as what data is contained within the file. In all cases, the first row of the file must be the header and the header must contain every required data column as specified in the file's details section; however, these columns can be defined in any order.
 
 ### Player Data
+
+Player Data contains all information the app needs about the player characters. This data is primarily used to run combat encounters but also to set the party's average level for [loot generation](#random-loot-generation) and balancing [random encounters](#generating-a-random-encounter). These are the columns required to be defined:
+- **Name**: The name of the player. It is advised to abbreviate the name as it will need to be typed every time the player is targeted by an attack or ability.
+- **Level**: The player's level, used to determine the party's average level and damage of cantrips.
+- **Size**: The player's size category, used for abilities that have size restrictments. Most players will be 'medium' or 'small' sized.
+- **Type**: The player's types and subtypes. Most players will be 'humanoid' and have a subtype such as 'elf' or 'human'.
+- **Move**: The player's movespeeds in feet. Most players will have only a 30ft ground speed, but all speeds can be listed in the order of ground->fly->climb->swim->burrow with a 0 indicating they do not have a speed of that type.  
+- **AC**: The player's armor class, used to determine if an attack hits them.
+- **Immunties**: The player's immunities. If damage of a type listed in a player's immunities would be dealt, it will deal no damage instead. Also, it is used to prevent conditions from being dealt or specific ability names.
+- **Vulnerabilities**: The player's vulnerabilities. If damage of a type listed in a player's vulnerabilities would be dealt, it will deal double damage instead.
+- **Resistances**: The player's resistances. If damage of a type listed in a player's resistances would be dealt, it will deal half damage instead.
+- **Atk**: The bonus to attack rolls that should be added for each of the player's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands. If the players are adding their own bonuses, simply list the bonus as 0.
+- **Damage**: The amount of damage that should be dealt for each of a player's attacks. After an attack hits, the damage dice will be displayed as a reminder of what should be rolled for damage. 
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
+- **Spell DC**: The player's spell DC, used to determine the DC of any spells cast with undefined DCs. 
+- **Use Abilities**: Any spells or abilities the player can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
+- **Advantages**: Any roll types that the player should have advantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general. 
+- **Disadvantages**: Any roll types that the player should have disadvantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general.
+- **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list can be found here. (TODO: link to misc data help docs)
 
 ### Creature Data
 

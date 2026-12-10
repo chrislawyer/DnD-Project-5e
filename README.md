@@ -60,7 +60,7 @@ Player Data contains all information the app needs about the player characters. 
 - **Use Abilities**: Any spells or abilities the player can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
 - **Advantages**: Any roll types that the player should have advantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general. 
 - **Disadvantages**: Any roll types that the player should have disadvantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general.
-- **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list can be found here. (TODO: link to misc data help docs)
+- **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
 
 ### Creature Data
 

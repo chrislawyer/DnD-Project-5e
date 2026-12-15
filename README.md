@@ -64,6 +64,37 @@ Player Data contains all information the app needs about the player characters. 
 
 ### Creature Data
 
+Creature Data contains all information the app needs about opposing creatures andf monsters. This data is primarily used to run combat encounters but also to [generate random encounters](#generating-a-random-encounter). This data can also be filtered using the [find command](#find). Many of the same data columns from Player Data are required to be defined here as well as a few extra:
+- **Name**: The name of the creature.
+- **Size**: The creature's size category, used for abilities that have size restrictments.
+- **Type**: The creature's types and subtypes.
+- **Move**: The creature's movespeeds in feet. All speeds can be listed in the order of ground->fly->climb->swim->burrow with a 0 indicating they do not have a speed of that type.
+- **AC**: The creature's armor class, used to determine if an attack hits them.
+- **HP**: The creature's hit points, can be given as a dice calculation, which will be rolled when the creature is loaded, or a static number
+- **Init**: The creature's bonus to initiative rolls.
+- **Str Save**: The creature's bonus to strength saving throws.
+- **Dex Save**: The creature's bonus to dexterity saving throws.
+- **Con Save**: The creature's bonus to constitution saving throws.
+- **Int Save**: The creature's bonus to intelligence saving throws.
+- **Wis Save**: The creature's bonus to wisdom saving throws.
+- **Cha Save**: The creature's bonus to charisma saving throws.
+- **Immunties**: The creature's immunities. If damage of a type listed in a creature's immunities would be dealt, it will deal no damage instead. Also, it is used to prevent conditions from being dealt or specific ability names.
+- **Vulnerabilities**: The creature's vulnerabilities. If damage of a type listed in a creature's vulnerabilities would be dealt, it will deal double damage instead.
+- **Resistances**: The creature's resistances. If damage of a type listed in a creature's resistances would be dealt, it will deal half damage instead.
+- **CR**: The creature's Challenge Rating, used to balance [random encounters](#generating-a-random-encounter).
+- **Atk**: The bonus to attack rolls that should be added for each of the creature's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands.
+- **Damage**: The amount of damage that should be dealt for each of a creature's attacks.
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
+- **Spell Atk**: The creature's bonus to spell attack rolls, used for any spells that require an attack.
+- **Spell DC**: The creature's spell DC, used to determine the DC of any spells cast with undefined DCs. 
+- **Use Abilities**: Any spells or abilities the creature can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
+- **Abilities Info**: The string of text that will be displayed when using the [abilities command](#abilities) giving an overview of all abilities the creature has. 
+- **Advantages**: Any roll types that the creature should have advantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general. 
+- **Disadvantages**: Any roll types that the creature should have disadvantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general.
+- **Misc**: Any of the creature's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
+- **Environments**: A list of every environment the creature can be found in, used for the [encounter command](#encounter).
+
 ### Character Data
 
 ### Ability Data

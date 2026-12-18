@@ -194,6 +194,21 @@ Choosing any of theese options will create the encounter with the appropriate nu
 
 ### Roll Modifiers
 
+When the app is in player mode, every command that makes a roll allows extra optional arguments that can modify the roll. These are the arguments and how they alter the roll being made:
+**a**: Advantage - gives advantage on the roll, rolling two dice and taking the higher result
+**d**: Disadvantage - gives disadvantage on the roll, rolling two dice and taking the lower result
+**g**: Guidance - adds a d4 to the roll
+**b**: Bane - subtracts a d4 from the roll
+**h**: Hex - adds a d6 of necrotic damage to every hit
+**hm**: Hunter's Mark - add a d6 of additional damage to every hit
+**hc**: Hexblade's Curse - adds proficiency bonus to damage rolls and triggers a critical hit on attack rolls of 19s
+**bs**: Bladesong - adds intelligence bonus to concentration checks
+**[x]d[y]**: Custom Modifier - adds a bonus to the roll equal to xdy (the dice calculation given)
+
+Example 1: If we want to make a charisma check with advantage, we would enter the command `cha a`
+Example 2: If we want to make a set a melee attacks against a target we have marked with hunter's mark while we are under the effect of a bless spell (adding 1d4 to attack rolls), we would enter the command `m g a`. Note that the 'g' and 'a' modifiers can be entered in any order. 
+Example 3: If we want to cast the firebolt spell with disadvantage and we have a feature that lets us deal an extra 2d4 damage with this spell. We would enter the command `u firebolt d 2d4`. Note that the 'd' and '2d4' modifiers can be entered in any order.
+
 ## Opening a Bookmark
 
 Using the [open command](#open), it is possible to search for any bookmark that has been defined in "Bookmark Data.csv" which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.

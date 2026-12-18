@@ -58,13 +58,13 @@ Player Data contains all information the app needs about the player characters. 
 - **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
 - **Spell DC**: The player's spell DC, used to determine the DC of any spells cast with undefined DCs. 
 - **Use Abilities**: Any spells or abilities the player can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
-- **Advantages**: Any roll types that the player should have advantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general. 
-- **Disadvantages**: Any roll types that the player should have disadvantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general.
+- **Advantages**: Any roll types that the player should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
+- **Disadvantages**: Any roll types that the player should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
 - **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
 
 ### Creature Data
 
-Creature Data contains all information the app needs about opposing creatures andf monsters. This data is primarily used to run combat encounters but also to [generate random encounters](#generating-a-random-encounter). This data can also be filtered using the [find command](#find). Many of the same data columns from Player Data are required to be defined here as well as a few extra:
+Creature Data contains all information the app needs about opposing creatures and monsters. This data is primarily used to run combat encounters but also to [generate random encounters](#generating-a-random-encounter). This data can also be filtered using the [find command](#find). Many of the same data columns from Player Data are required to be defined here, as well as a few extra:
 - **Name**: The name of the creature.
 - **Size**: The creature's size category, used for abilities that have size restrictments.
 - **Type**: The creature's types and subtypes.
@@ -90,12 +90,39 @@ Creature Data contains all information the app needs about opposing creatures an
 - **Spell DC**: The creature's spell DC, used to determine the DC of any spells cast with undefined DCs. 
 - **Use Abilities**: Any spells or abilities the creature can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
 - **Abilities Info**: The string of text that will be displayed when using the [abilities command](#abilities) giving an overview of all abilities the creature has. 
-- **Advantages**: Any roll types that the creature should have advantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general. 
-- **Disadvantages**: Any roll types that the creature should have disadvantage on. This could by any skills checks, saving throws, abilities matching this type or even any saving throws against magical abilities in general.
+- **Advantages**: Any roll types that the creature should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
+- **Disadvantages**: Any roll types that the creature should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
 - **Misc**: Any of the creature's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
 - **Environments**: A list of every environment the creature can be found in, used for the [encounter command](#encounter).
 
 ### Character Data
+
+Character Data contains all information the app needs about the user's own personal characters when [using the app as a player](#using-the-app-as-a-player). A druid's wildshape forms or specific summons can also be placed here. Many of the same data columns as those found in [Player Data](#player-data) and [Creature Data](#creature-data) are required to be defined here, as well as a few extra:
+- **Name**: The name of the character.
+- **Level/CR**: The character's level if they are a player character, or challenge rating if they are a wildshape form or summon.
+- **Size**: The character's size category, used for abilities that have size restrictments.
+- **HP**: The character's hit points, can be given as a dice calculation for summons which will be rolled when it is summoned.
+- **HD**: The size of the character's hit dice. For example, a fighter has an HD of 10 because their hit die is a d10.
+- **Move**: The character's movespeeds in feet. All speeds can be listed in the order of ground->fly->climb->swim->burrow with a 0 indicating they do not have a speed of that type.
+- **Prof Bonus**: The character's proficiency bonus.
+- **Proficiencies**: A list of the character's proficiencies such as skills and saving throws.
+- **Expertise**: A list of the character's expertises, typically just skills, meaning rolls which should add the proficiency bonus twice
+- **Str**: The character's bonus to strength, used for strength checks and saving throws
+- **Dex**: The character's bonus to dexterity checks and saving throws.
+- **Con**: The character's bonus to constitution checks and saving throws.
+- **Int**: The character's bonus to intelligence checks and saving throws.
+- **Wis**: The character's bonus to wisdom checks and saving throws.
+- **Cha**: The character's bonus to charisma checks and saving throws.
+- **Atk**: The bonus to attack rolls that should be added for each of the character's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands.
+- **Damage**: The amount of damage that should be dealt for each of a character's attacks.
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
+- **Spell Atk**: The character's bonus to spell attack rolls, used for any spells that require an attack.
+- **Spell DC**: The character's spell DC, used to determine the DC of any spells cast with undefined DCs. 
+- **Use Abilities**: Any spells or abilities the character can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
+- **Advantages**: Any roll types that the character should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
+- **Disadvantages**: Any roll types that the character should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
+- **Misc**: Any of the character's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
 
 ### Ability Data
 
@@ -164,6 +191,8 @@ Choosing any of theese options will create the encounter with the appropriate nu
 ## Random Loot Generation
 
 ## Using the App as a Player
+
+### Roll Modifiers
 
 ## Opening a Bookmark
 
@@ -707,6 +736,144 @@ Note: targets are only optional for abilities that create a trigger\
 Note 2: This command can also be used [inside of an encounter](#use)
 
 ### Player-Exclusive Commands
+
+These commands can only be used when [using the app as a player](#using-the-app-as-a-player)
+
+#### hd
+Rolls the number of hit dice given, or 1 if no number is given, adding the character's con mod to each roll. Useful when spending hit dice during short rests
+Usage: hd ([number])
+
+#### revert
+Reverts the character's current shapeshift back to its original form, restoring all stats. Useful when exiting wildshape as a druid or from the polymorph or other similar spells
+Usage: revert
+
+#### conc
+Makes a concentration check using the given damage taken number to set the dc, or asks for it if none is given, can be used with [roll modifiers](#roll-modifiers)
+Usage: conc ([damage]) ([rollmod1][rollmod2]...)
+
+#### str
+Makes a strength check, can be used with [roll modifiers](#roll-modifiers)
+Usage: str ([rollmod1],[rollmod2]...)
+
+#### ath
+Makes an athletics check, can be used with [roll modifiers](#roll-modifiers)
+Usage: ath ([rollmod1],[rollmod2]...)
+
+#### dex
+Makes a dexterity check, can be used with [roll modifiers](#roll-modifiers)
+Usage: dex ([rollmod1],[rollmod2]...)
+
+#### init
+Makes an initiative check, can be used with [roll modifiers](#roll-modifiers)
+Usage: init ([rollmod1],[rollmod2]...)
+
+#### acr
+Makes an acrobatics check, can be used with [roll modifiers](#roll-modifiers)
+Usage: acr ([rollmod1],[rollmod2]...)
+
+#### sle
+Makes a sleight of hand check, can be used with [roll modifiers](#roll-modifiers)
+Usage: sle ([rollmod1],[rollmod2]...)
+
+#### ste
+Makes a stealth check, can be used with [roll modifiers](#roll-modifiers)
+Usage: ste ([rollmod1],[rollmod2]...)
+
+#### con
+Makes a constitution check, can be used with [roll modifiers](#roll-modifiers)
+Usage: con ([rollmod1],[rollmod2]...)
+
+#### int
+Makes an intelligence check, can be used with [roll modifiers](#roll-modifiers)
+Usage: int ([rollmod1],[rollmod2]...)
+
+#### arc
+Makes an arcana check, can be used with [roll modifiers](#roll-modifiers)
+Usage: arc ([rollmod1],[rollmod2]...)
+
+#### his
+Makes a history check, can be used with [roll modifiers](#roll-modifiers)
+Usage: his ([rollmod1],[rollmod2]...)
+
+#### inv
+Makes an investigation check, can be used with [roll modifiers](#roll-modifiers)
+Usage: inv ([rollmod1],[rollmod2]...)
+
+#### nat
+Makes a nature check, can be used with [roll modifiers](#roll-modifiers)
+Usage: nat ([rollmod1],[rollmod2]...)
+
+#### rel
+Makes a religion check, can be used with [roll modifiers](#roll-modifiers)
+Usage: rel ([rollmod1],[rollmod2]...)
+
+#### wis
+Makes a wisdom check, can be used with [roll modifiers](#roll-modifiers)
+Usage: wis ([rollmod1],[rollmod2]...)
+
+#### ani
+Makes an animal handling check, can be used with [roll modifiers](#roll-modifiers)
+Usage: ani ([rollmod1],[rollmod2]...)
+
+#### ins
+Makes an insight check, can be used with [roll modifiers](#roll-modifiers)
+Usage: ins ([rollmod1],[rollmod2]...)
+
+#### med
+Makes a medicine check, can be used with [roll modifiers](#roll-modifiers)
+Usage: med ([rollmod1],[rollmod2]...)
+
+#### perc
+Makes a perception check, can be used with [roll modifiers](#roll-modifiers)
+Usage: perc ([rollmod1],[rollmod2]...)
+
+#### sur
+Makes a survival check, can be used with [roll modifiers](#roll-modifiers)
+Usage: sur ([rollmod1],[rollmod2]...)
+
+#### cha
+Makes a charisma check, can be used with [roll modifiers](#roll-modifiers)
+Usage: cha ([rollmod1],[rollmod2]...)
+
+#### dec
+Makes a deception check, can be used with [roll modifiers](#roll-modifiers)
+Usage: dec ([rollmod1],[rollmod2]...)
+
+#### inti
+Makes an intimidation check, can be used with [roll modifiers](#roll-modifiers)
+Usage: inti ([rollmod1],[rollmod2]...)
+
+#### perf
+Makes a performance check, can be used with [roll modifiers](#roll-modifiers)
+Usage: perf ([rollmod1],[rollmod2]...)
+
+#### pers
+Makes a persuasion check, can be used with [roll modifiers](#roll-modifiers)
+Usage: pers ([rollmod1],[rollmod2]...)
+
+#### strs
+Makes a strength saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: strs ([rollmod1],[rollmod2]...)
+
+#### dexs
+Makes a dexterity saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: dexs ([rollmod1],[rollmod2]...)
+
+#### cons
+Makes a constitution saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: cons ([rollmod1],[rollmod2]...)
+
+#### wiss
+Makes a wisdom saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: wiss ([rollmod1],[rollmod2]...)
+
+#### chas
+Makes a charisma saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: chas ([rollmod1],[rollmod2]...)
+
+#### deaths
+Makes a death saving throw, can be used with [roll modifiers](#roll-modifiers)
+Usage: deaths ([rollmod1],[rollmod2]...)
 
 ### Casino Commands
 

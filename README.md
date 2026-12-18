@@ -740,139 +740,139 @@ Note 2: This command can also be used [inside of an encounter](#use)
 These commands can only be used when [using the app as a player](#using-the-app-as-a-player)
 
 #### hd
-Rolls the number of hit dice given, or 1 if no number is given, adding the character's con mod to each roll. Useful when spending hit dice during short rests
+Rolls the number of hit dice given, or 1 if no number is given, adding the character's con mod to each roll. Useful when spending hit dice during short rests\
 Usage: hd ([number])
 
 #### revert
-Reverts the character's current shapeshift back to its original form, restoring all stats. Useful when exiting wildshape as a druid or from the polymorph or other similar spells
+Reverts the character's current shapeshift back to its original form, restoring all stats. Useful when exiting wildshape as a druid or from the polymorph or other similar spells\
 Usage: revert
 
 #### conc
-Makes a concentration check using the given damage taken number to set the dc, or asks for it if none is given, can be used with [roll modifiers](#roll-modifiers)
+Makes a concentration check using the given damage taken number to set the dc, or asks for it if none is given, can be used with [roll modifiers](#roll-modifiers)\
 Usage: conc ([damage]) ([rollmod1][rollmod2]...)
 
 #### str
-Makes a strength check, can be used with [roll modifiers](#roll-modifiers)
+Makes a strength check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: str ([rollmod1],[rollmod2]...)
 
 #### ath
-Makes an athletics check, can be used with [roll modifiers](#roll-modifiers)
+Makes an athletics check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: ath ([rollmod1],[rollmod2]...)
 
 #### dex
-Makes a dexterity check, can be used with [roll modifiers](#roll-modifiers)
+Makes a dexterity check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: dex ([rollmod1],[rollmod2]...)
 
 #### init
-Makes an initiative check, can be used with [roll modifiers](#roll-modifiers)
+Makes an initiative check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: init ([rollmod1],[rollmod2]...)
 
 #### acr
-Makes an acrobatics check, can be used with [roll modifiers](#roll-modifiers)
+Makes an acrobatics check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: acr ([rollmod1],[rollmod2]...)
 
 #### sle
-Makes a sleight of hand check, can be used with [roll modifiers](#roll-modifiers)
+Makes a sleight of hand check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: sle ([rollmod1],[rollmod2]...)
 
 #### ste
-Makes a stealth check, can be used with [roll modifiers](#roll-modifiers)
+Makes a stealth check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: ste ([rollmod1],[rollmod2]...)
 
 #### con
-Makes a constitution check, can be used with [roll modifiers](#roll-modifiers)
+Makes a constitution check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: con ([rollmod1],[rollmod2]...)
 
 #### int
-Makes an intelligence check, can be used with [roll modifiers](#roll-modifiers)
+Makes an intelligence check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: int ([rollmod1],[rollmod2]...)
 
 #### arc
-Makes an arcana check, can be used with [roll modifiers](#roll-modifiers)
+Makes an arcana check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: arc ([rollmod1],[rollmod2]...)
 
 #### his
-Makes a history check, can be used with [roll modifiers](#roll-modifiers)
+Makes a history check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: his ([rollmod1],[rollmod2]...)
 
 #### inv
-Makes an investigation check, can be used with [roll modifiers](#roll-modifiers)
+Makes an investigation check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: inv ([rollmod1],[rollmod2]...)
 
 #### nat
-Makes a nature check, can be used with [roll modifiers](#roll-modifiers)
+Makes a nature check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: nat ([rollmod1],[rollmod2]...)
 
 #### rel
-Makes a religion check, can be used with [roll modifiers](#roll-modifiers)
+Makes a religion check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: rel ([rollmod1],[rollmod2]...)
 
 #### wis
-Makes a wisdom check, can be used with [roll modifiers](#roll-modifiers)
+Makes a wisdom check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: wis ([rollmod1],[rollmod2]...)
 
 #### ani
-Makes an animal handling check, can be used with [roll modifiers](#roll-modifiers)
+Makes an animal handling check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: ani ([rollmod1],[rollmod2]...)
 
 #### ins
-Makes an insight check, can be used with [roll modifiers](#roll-modifiers)
+Makes an insight check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: ins ([rollmod1],[rollmod2]...)
 
 #### med
-Makes a medicine check, can be used with [roll modifiers](#roll-modifiers)
+Makes a medicine check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: med ([rollmod1],[rollmod2]...)
 
 #### perc
-Makes a perception check, can be used with [roll modifiers](#roll-modifiers)
+Makes a perception check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: perc ([rollmod1],[rollmod2]...)
 
 #### sur
-Makes a survival check, can be used with [roll modifiers](#roll-modifiers)
+Makes a survival check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: sur ([rollmod1],[rollmod2]...)
 
 #### cha
-Makes a charisma check, can be used with [roll modifiers](#roll-modifiers)
+Makes a charisma check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: cha ([rollmod1],[rollmod2]...)
 
 #### dec
-Makes a deception check, can be used with [roll modifiers](#roll-modifiers)
+Makes a deception check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: dec ([rollmod1],[rollmod2]...)
 
 #### inti
-Makes an intimidation check, can be used with [roll modifiers](#roll-modifiers)
+Makes an intimidation check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: inti ([rollmod1],[rollmod2]...)
 
 #### perf
-Makes a performance check, can be used with [roll modifiers](#roll-modifiers)
+Makes a performance check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: perf ([rollmod1],[rollmod2]...)
 
 #### pers
-Makes a persuasion check, can be used with [roll modifiers](#roll-modifiers)
+Makes a persuasion check, can be used with [roll modifiers](#roll-modifiers)\
 Usage: pers ([rollmod1],[rollmod2]...)
 
 #### strs
-Makes a strength saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a strength saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: strs ([rollmod1],[rollmod2]...)
 
 #### dexs
-Makes a dexterity saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a dexterity saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: dexs ([rollmod1],[rollmod2]...)
 
 #### cons
-Makes a constitution saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a constitution saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: cons ([rollmod1],[rollmod2]...)
 
 #### wiss
-Makes a wisdom saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a wisdom saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: wiss ([rollmod1],[rollmod2]...)
 
 #### chas
-Makes a charisma saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a charisma saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: chas ([rollmod1],[rollmod2]...)
 
 #### deaths
-Makes a death saving throw, can be used with [roll modifiers](#roll-modifiers)
+Makes a death saving throw, can be used with [roll modifiers](#roll-modifiers)\
 Usage: deaths ([rollmod1],[rollmod2]...)
 
 ### Casino Commands

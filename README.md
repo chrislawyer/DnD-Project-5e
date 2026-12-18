@@ -54,13 +54,13 @@ Player Data contains all information the app needs about the player characters. 
 - **Resistances**: The player's resistances. If damage of a type listed in a player's resistances would be dealt, it will deal half damage instead.
 - **Atk**: The bonus to attack rolls that should be added for each of the player's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands. If the players are adding their own bonuses, simply list the bonus as 0.
 - **Damage**: The amount of damage that should be dealt for each of a player's attacks. After an attack hits, the damage dice will be displayed as a reminder of what should be rolled for damage. 
-- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using [oh](#oh).
 - **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
 - **Spell DC**: The player's spell DC, used to determine the DC of any spells cast with undefined DCs. 
 - **Use Abilities**: Any spells or abilities the player can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
 - **Advantages**: Any roll types that the player should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
 - **Disadvantages**: Any roll types that the player should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
-- **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
+- **Misc**: Any of the player's feats or other passive abilities. These can have a variety of effects, and a comprehensive list is available [here](#misc-data).
 
 ### Creature Data
 
@@ -84,7 +84,7 @@ Creature Data contains all information the app needs about opposing creatures an
 - **CR**: The creature's Challenge Rating, used to balance [random encounters](#generating-a-random-encounter).
 - **Atk**: The bonus to attack rolls that should be added for each of the creature's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands.
 - **Damage**: The amount of damage that should be dealt for each of a creature's attacks.
-- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using [oh](#oh).
 - **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
 - **Spell Atk**: The creature's bonus to spell attack rolls, used for any spells that require an attack.
 - **Spell DC**: The creature's spell DC, used to determine the DC of any spells cast with undefined DCs. 
@@ -92,7 +92,7 @@ Creature Data contains all information the app needs about opposing creatures an
 - **Abilities Info**: The string of text that will be displayed when using the [abilities command](#abilities) giving an overview of all abilities the creature has. 
 - **Advantages**: Any roll types that the creature should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
 - **Disadvantages**: Any roll types that the creature should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
-- **Misc**: Any of the creature's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
+- **Misc**: Any of the creature's feats or other passive abilities. These can have a variety of effects, and a comprehensive list is available [here](#misc-data).
 - **Environments**: A list of every environment the creature can be found in, used for the [encounter command](#encounter).
 
 ### Character Data
@@ -115,14 +115,14 @@ Character Data contains all information the app needs about the user's own perso
 - **Cha**: The character's bonus to charisma checks and saving throws.
 - **Atk**: The bonus to attack rolls that should be added for each of the character's attacks, used for the [melee](#melee) and [ranged](#ranged) attack commands.
 - **Damage**: The amount of damage that should be dealt for each of a character's attacks.
-- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using ohtypes (TODO: link to ohtypes in misc docs)
+- **On Hit Abilities**: Any abilities that should automatically be applied once an attack hits. Different abilities can be defined for each attack, and the ability's types can be defined in "Misc" using [oh](#oh)
 - **Weapon Types**: The damage types of the weapon being used for the attack. If the attack is from a magical weapon, simply add 'magic' to its other damage types.
 - **Spell Atk**: The character's bonus to spell attack rolls, used for any spells that require an attack.
 - **Spell DC**: The character's spell DC, used to determine the DC of any spells cast with undefined DCs. 
 - **Use Abilities**: Any spells or abilities the character can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
 - **Advantages**: Any roll types that the character should have advantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general. 
 - **Disadvantages**: Any roll types that the character should have disadvantage on. This could be any skills checks, saving throws, abilities matching this type, or even any saving throws against magical abilities in general.
-- **Misc**: Any of the character's feats or other passive abilities. These can have a variety of effects, and a comprehensive list describing each one can be found here. (TODO: link to misc data help docs)
+- **Misc**: Any of the character's feats or other passive abilities. These can have a variety of effects, and a comprehensive list is available [here](#misc-data).
 
 ### Ability Data
 
@@ -942,3 +942,250 @@ Removes an actor from the table.\
 Usage: remove ([actor])\
 Note: if no name is given, you will be presented with a list of options\
 Note 2: can only be used between hands of table games
+
+### Misc Data
+
+Misc Data is a field located in [Player Data](#player-data), [Creature Data](#creature-data), and [Character Data](#character-data). It is used to indicate passive abilities and feats. Each misc data stat is seperated by a ; and and each stat can have an argument which is seperated by a -. Below is a list of each valid misc stat, a description of what it does, and what argument it takes if any.
+
+#### bane
+A name-based favored enemy effect. The creature type is used as the stat name instead of `bane`.\
+Argument: Bonus damage granted when hitting the specified creature type\
+Example: `beast-2;orc-1d8` gives 2 extra damage against beasts, and 1d8 extra damage against orcs
+
+#### oh
+Sets damage types for on-hit abilities. 'oh' applies to melee and ranged abilities, 'ohm' to melee abilities, and 'ohr' to ranged abilities.\
+'ohm0' sets the types for the first set of melee abilities, and 'ohm00' sets the types for the first ability in that set.\
+Argument: Each damage type separated by commas\
+Example 1: `ohm-poison,paralyze;ohr-sleep` gives melee on-hit abilities poison and paralyze types and ranged on-hit abilities the sleep type.\
+Example 2: `ohm0-fire;ohm1-paralysis` gives the first melee attack set fire damage and the second melee attack set paralysis.\
+A more specific type always overrides a more general type. For example, `ohm-fire` overrides `oh-poison` for melee abilities.
+
+#### critc
+Sets the minimum roll required to score a critical hit. 'mcritc' applies to melee attacks, 'rcritc' to ranged attacks, 'mcritc0' applies to melee attacks in the first set, and 'mcritc00' applies to the first attack in that set.\
+Argument: Critical chance\
+If no critical chance is given, 20 is assumed. A more specific critical chance overrides a more general one.
+
+#### critd
+Sets the damage multiplier for critical hits. 'mcritd' applies to melee attacks, 'rcritd' to ranged attacks, 'mcritd0' applies to melee attacks in the first set, and 'mcritd00' applies to the first attack in that set.\
+Argument: Critical damage multiplier\
+If no critical damage is given, 2 is assumed. A more specific critical multiplier overrides a more general one.
+
+#### thorns
+Deals damage back to an attacker when the character is struck.\
+Argument: Damage amount or calculation followed by optional damage types, separated by commas\
+Example: `thorns-1d10,piercing,nonmagic` deals 1d10 nonmagical piercing damage back to attackers when this character is hit. The damage argument can be a damage calculation.
+
+#### cleave
+Grants the Cleave feat, allowing an extra melee attack after taking down an enemy.\
+Argument: None
+
+#### icleave
+Grants the Improved Cleave, also called Greater Cleave, feat, allowing an extra melee attack after any killing blow.\
+Argument: None
+
+#### regen
+Heals the character at the start of its turn and disables regeneration for its next turn after damage of specific types.\
+Argument: Healing amount followed by optional disabling damage types, separated by commas\
+Example: `regen-10,fire,lightning` heals the character for 10 HP at the start of each turn and disables regeneration for 1 turn after taking fire or lightning damage.\
+If at least one disabling type is specified, the creature will not die at 0 HP unless regeneration is disabled.
+
+#### evasion
+When the character makes a Dexterity saving throw that allows half damage, it takes no damage on a success and half damage on a failure.\
+Argument: None
+
+#### avoidance
+When the character makes any saving throw that allows half damage, it takes no damage on a success and half damage on a failure.\
+Argument: None
+
+#### iflank
+Adds bonus damage to weapon attacks while flanking.\
+Argument: Bonus damage
+
+#### mobility
+Gives attacks of opportunity against this character disadvantage.\
+Argument: None
+
+#### grab
+Sets the largest opponent size category the character can attempt to grapple.\
+Argument: Maximum number of size categories larger than the character\
+Example: `grab-1` allows the character to grapple an opponent up to 1 size category larger.\
+If the maximum grapple size is smaller than the character's own size, this stat is not needed.
+
+#### turn
+Sets the character's effective level for Turn Undead and Destroy Undead.\
+Argument: Turn Undead level\
+If no argument is given, the character's level or CR is used.
+
+#### sa
+Grants Sneak Attack damage.\
+Argument: Sneak Attack damage calculation
+
+#### rage
+Sets the damage bonus granted while raging.\
+Argument: Rage damage bonus
+
+#### bc
+Sets extra damage dice rolled for Brutal Critical on melee weapon critical hits.\
+Argument: Brutal Critical damage calculation
+
+#### pr
+Grants Persistent Rage, giving rage an unlimited duration.\
+Argument: None
+
+#### ham
+Grants Heavy Armor Master, subtracting 3 damage from hits with nonmagical weapons.\
+Argument: None
+
+#### mdex
+Makes melee attacks use Dexterity instead of Strength.\
+Argument: None
+
+#### rstr
+Makes ranged attacks use Strength instead of Dexterity.\
+Argument: None
+
+#### dm
+Grants Deflect Missiles.\
+Argument: Total damage reduction bonus, usually Dexterity modifier plus monk level
+
+#### oht
+Grants the monk Open Hand Technique.\
+Argument: None
+
+#### igrapple
+Makes a target restrained after the character successfully grapples it.\
+Argument: None
+
+#### uf
+Grants Undead Fortitude, allowing the character to make a Constitution save after taking lethal damage to remain at 1 HP.\
+Argument: None
+
+#### parry
+Allows the character to use a reaction to improve its AC against a single melee attack.\
+Argument: AC bonus
+
+#### spmod
+Sets the creature's spellcasting modifier for spells that use it directly, such as cure wounds or spiritual weapon. This is only necessary when spells use the modifier directly and the creature's modifier is not already its normal value.\
+Argument: Spellcasting modifier\
+Multiple spellcasting modifiers can be declared by adding a number to the end of `spmod`, such as `spmod1`.
+
+#### splvl
+Sets the creature's spellcasting level for cantrips and level-scaled effects. This is only necessary when the creature's spellcasting level differs from its level or CR.\
+Argument: Spellcasting level
+
+#### relentless
+Allows the first fatal hit equal to or below the argument to leave the creature alive at 1 HP.\
+Argument: Maximum damage that can be received while remaining at 1 HP
+
+#### grablimit
+Sets the maximum number of opponents the creature can grapple at once. This affects whether the creature seeks new grapple targets while already grappling an opponent.\
+Argument: Maximum grappled opponent count\
+If one attack can grapple only one opponent, this stat is not needed.
+
+#### bfrenzy
+Grants Blood Frenzy, giving advantage on melee attacks against creatures with less than maximum HP.\
+Argument: None
+
+#### db
+Triggers a named ability when the creature is killed. Targets for the death ability can be selected when it is used.\
+Argument: Ability name from `Use Abilities`\
+The named ability must be present in the creature's `Use Abilities`.
+
+#### lresist
+Grants Legendary Resistance, meaning the creature can choose to automatically succeed a saving throw.\
+Argument: Number of uses
+
+#### idsmite
+Grants Improved Divine Smite, dealing an additional 1d8 when Divine Smite is used.\
+Argument: None
+
+#### pet
+Marks a summoned creature or pet as not counting toward the party's average level or taking a share of the party's experience.\
+Argument: None\
+This stat is significant only for player creatures.
+
+#### passive
+Uses named abilities at the start of combat.\
+Argument: Ability names separated by commas\
+The abilities must be in `Use Abilities` and can only be cast on the actor itself. Trigger abilities are used without a target.
+
+#### reactive
+Restores the creature's reaction each turn of combat.\
+Argument: None
+
+#### spellreflect
+Allows the creature to use its reaction when a single-target spell attack misses it or when it succeeds on a save against a single-target spell, reflecting the spell at another creature within range.\
+Argument: Reflection range in feet
+
+#### lactions
+Grants legendary actions.\
+Argument: Number of legendary actions per round, usually 3
+
+#### indomitable
+Allows the creature to reroll failed saving throws.\
+Argument: Number of rerolls
+
+#### ud
+Grants Uncanny Dodge, allowing a reaction to halve the damage from an attack.\
+Argument: None
+
+#### survivor
+Heals the creature at the start of its turn while it is above 1 HP and below half maximum HP.\
+Argument: Healing amount each turn
+
+#### deathsave
+Sets a bonus to death saving throws.\
+Argument: Death save bonus
+
+#### dol
+Grants Disciple of Life. When the creature casts a healing spell of at least 1st level, each target heals for an additional 2 plus the spell's level.\
+Argument: None
+
+#### bh
+Grants Blessed Healer. When the creature casts a healing spell of at least 1st level that heals another creature, the caster heals for 2 plus the spell's level.\
+Argument: None
+
+#### sm
+Grants Shield Master, providing a bonus to Dexterity saves against effects that target only the creature, allowing a reaction to take no damage on a successful Dexterity save that normally deals half damage, and allowing a shove after an attack action.\
+Argument: Shield AC bonus
+
+#### gwm
+Grants Great Weapon Master, giving an extra attack once per turn after a critical hit or killing blow with a melee weapon.\
+Argument: None
+
+#### aop
+Grants Aura of Protection, adding a saving throw bonus for allies within 10 feet while the creature is conscious.\
+Argument: Saving throw bonus\
+The bonus is only applied when it changes a failed save into a successful save.
+
+#### ad
+Grants Arcane Deflection, allowing a +2 AC bonus when hit by an attack or a +4 saving throw bonus when failing a save as a reaction.\
+Argument: None
+
+#### dfn
+Grants necrotic Divine Fury. While raging, the first weapon attack hit each round deals 1d6 necrotic damage plus half the Barbarian level.\
+Argument: Barbarian level\
+If no argument is given, the creature's level or CR is used.
+
+#### dfr
+Grants radiant Divine Fury. While raging, the first weapon attack hit each round deals 1d6 radiant damage plus half the Barbarian level.\
+Argument: Barbarian level\
+If no argument is given, the creature's level or CR is used.
+
+#### lair
+Links the creature to a lair, allowing it to be fought within its own special lair with lair actions and possibly a higher encounter CR.\
+Argument: Lair name from Lair Data, usually the creature's name\
+If no argument is given, the creature's name is used to search for a lair.
+
+#### ll
+Grants Lightning Launcher, dealing an extra 1d6 lightning damage on ranged attacks once per turn.\
+Argument: None
+
+#### fi
+Grants Fungal Infestation, raising a 1 HP zombie as a reaction when a small or large beast or humanoid dies within 10 feet.\
+Argument: None
+
+#### conc
+Adds a bonus when the character makes concentration checks to maintain a spell, such as with Bladesong.\
+Argument: Saving throw bonus
+

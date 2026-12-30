@@ -38,11 +38,11 @@ There are 11 .csv files described below that provide the app with various data t
 - [**Weapon Data.csv**](#weapon-data): all data pertaining to every equippable weapon
 - [**Loot Data.csv**](#loot-data): all data pertaining to random loot drops
 
-Each data file's section contains an overview of how its data is used in the app as well as what data is contained within the file. In all cases, the first row of the file must be the header and the header must contain every required data column as specified in the file's details section; however, these columns can be defined in any order.
+Each data file's section contains an overview of how its data is used in the app as well as what data is contained within the file. In all cases, the first row of the file must be the header and the header must contain every required data field as specified in the file's details section; however, these fields can be defined in any order.
 
 ### Player Data
 
-Player Data contains all information the app needs about the player characters. This data is primarily used to run combat encounters but also to set the party's average level for [loot generation](#random-loot-generation) and balancing [random encounters](#generating-a-random-encounter). These are the columns required to be defined:
+Player Data contains all information the app needs about the player characters. This data is primarily used to run combat encounters but also to set the party's average level for [loot generation](#random-loot-generation) and balancing [random encounters](#generating-a-random-encounter). These are the fields required to be defined:
 - **Name**: The name of the player. It is advised to abbreviate the name as it will need to be typed every time the player is targeted by an attack or ability.
 - **Level**: The player's level, used to determine the party's average level and damage of cantrips.
 - **Size**: The player's size category, used for abilities that have size restrictments. Most players will be 'medium' or 'small' sized.
@@ -64,7 +64,7 @@ Player Data contains all information the app needs about the player characters. 
 
 ### Creature Data
 
-Creature Data contains all information the app needs about opposing creatures and monsters. This data is primarily used to run combat encounters but also to [generate random encounters](#generating-a-random-encounter). This data can also be filtered using the [find command](#find). Many of the same data columns from Player Data are required to be defined here, as well as a few extra:
+Creature Data contains all information the app needs about opposing creatures and monsters. This data is primarily used to run combat encounters but also to [generate random encounters](#generating-a-random-encounter). This data can also be filtered using the [find command](#find). Many of the same data fields from Player Data are required to be defined here, as well as a few extra:
 - **Name**: The name of the creature.
 - **Size**: The creature's size category, used for abilities that have size restrictments.
 - **Type**: The creature's types and subtypes.
@@ -97,7 +97,7 @@ Creature Data contains all information the app needs about opposing creatures an
 
 ### Character Data
 
-Character Data contains all information the app needs about the user's own personal characters when [using the app as a player](#using-the-app-as-a-player). A druid's wildshape forms or specific summons can also be placed here. Many of the same data columns as those found in [Player Data](#player-data) and [Creature Data](#creature-data) are required to be defined here, as well as a few extra:
+Character Data contains all information the app needs about the user's own personal characters when [using the app as a player](#using-the-app-as-a-player). A druid's wildshape forms or specific summons can also be placed here. Many of the same data fields as those found in [Player Data](#player-data) and [Creature Data](#creature-data) are required to be defined here, as well as a few extra:
 - **Name**: The name of the character.
 - **Level/CR**: The character's level if they are a player character, or challenge rating if they are a wildshape form or summon.
 - **Size**: The character's size category, used for abilities that have size restrictments.
@@ -126,6 +126,26 @@ Character Data contains all information the app needs about the user's own perso
 
 ### Ability Data
 
+Ability Data contains all information the app needs about an ability. Abilties can be defined in a player or creature's "Use Abilities" field to be used with the [use command](#use). Any field from this file can be overwritten when defining the ability. These are the fields required to be defined:
+- **Name**: The name of the ability.
+- **Base Level**: The spell's level if it is a spell, 0 if it is a cantrip, -1 if it is a magical ability, or -2 if it is a non-magical ability.
+- **Use Turn?**: Whether using the ability should advance to the next actor's turn, 'yes' or 'no'.
+- **Duration**: How long the ability's effect will last in rounds if it has one, -1 for infinite duration, actorstart/actorend/targetstart/targetend are also valid durations for effects that last until the start of the actor's next turn, end of the actor's next turn, start of the target's next turn or end of the target's next turn, respectively.
+- **Concentration?**: Whether the ability requires concentration, 'yes' or 'no'.
+- **Attack**: The type of spell attack that must be made to land the ability if any, could be 'melee' or 'ranged' or blank if no spell attack is required.
+- **Save**: The type of saving throw that must be made to resist the ability's effects if any. 'str', 'dex', 'con', 'int', 'wis', or 'cha'.
+- **Save Result**: How the result of the saving throw will affect the ability's actions. If 'negates', the ability fails or executes the secondary actions. If 'half', the ability deals half damage with any damaging actions. If 'none', the ability will still function as normal (this is useful for defining a saving throw type that triggers on a later turn instead of immediately when the ability is used).
+- **Static Damage?**: Whether the ability should deal the same amount of damage to every target, 'yes' or 'no'. Typically 'yes', except for spells like magic missile, scorching ray, and eldritch blast that can target the same enemies multiple times or multiple unique enemies.
+- **Trigger Duration**: If set to a number other than 0, defines the number of rounds during which this ability can be re-used with the [trigger command](#trigger). Useful for spells like spirit guardians that will likely trigger multiple times per cast. -1 sets it to an unlimited duration.
+- **Target Type Mods**: Defines if certain creature types should have advantage on saves, disadvantages on saves, be immune from the ability, or be the only type that can be affected by the ability.
+- **Type**: The type of the ability, which is referenced when deciding if a target is immune or should have advantage or disadvantage on the saving throw of the ability.
+- **Actions**: The actions define what effects occur on the target of the ability. It could be any number of things from damage to applying a debuff, or applying a status condition. Each of the ability actions are described [here](#ability-actions)
+- **Scaled Actions**: Similar to "Actions", but these are executed instead when a spell is cast above its base level. Adding '+lvldX' makes it so the spell will add an X die for each level above its base level that the spell is cast, which is the most common usage.
+- **Targets**: The number of targets or area the ability affects, only displayed with the [spell command](#spell) for reference and is not enforced by the app.
+- **Range**: The range of the ability, only displayed with the [spell command](#spell) for reference and is not enforced by the app.
+- **Target On Cast?**: If the ability has a trigger duration, states whether the ability have targets on the initial use, only displayed with the [spell command](#spell) for reference and is not enforced by the app.
+- **When To Trigger**: For abilities with a trigger duration, gives a brief description of when the ability should be triggered, only displayed with the [spell command](#spell) for reference and is not enforced by the app.
+
 ### Lair Data
 
 ### Bookmark Data
@@ -145,7 +165,7 @@ Character Data contains all information the app needs about the user's own perso
 
 Random encounters can be generated in two ways: using the [encounter command](#encounter) or the [auto command](#auto). The encounters generated will always scale with the average level of the party, following the encounter building rules in the Dungeon Master's Guide, and you will be given the choice of its difficulty between Easy, Medium, Hard, Deadly, or Random.
 
-The [encounter command](#encounter) is useful for generating encounters based on environment. The environment of each creature can be found in the 'Environments' column of the creature data file. Some common environments include arctic, coast, desert, forest, plains, hills, mountain, swamp, cave, ocean, city, and a number of planes. For example, if we want to generate a random encounter of medium difficulty in the arctic environment excluding creatures from other planes for our party with an average level of 12, we would enter the command `e arctic`, choose the third option "Medium" for the difficulty, and say "no" to the prompt asking if extraplanar creatures should be included. The app will then present this list of options for encounters:
+The [encounter command](#encounter) is useful for generating encounters based on environment. The environment of each creature can be found in the 'Environments' field of the creature data file. Some common environments include arctic, coast, desert, forest, plains, hills, mountain, swamp, cave, ocean, city, and a number of planes. For example, if we want to generate a random encounter of medium difficulty in the arctic environment excluding creatures from other planes for our party with an average level of 12, we would enter the command `e arctic`, choose the third option "Medium" for the difficulty, and say "no" to the prompt asking if extraplanar creatures should be included. The app will then present this list of options for encounters:
 - 1 adultwhitedragon (CR 13)
 - 3-4 fleshgolem (CR 5)
 - 2 frostgiant (CR 8)
@@ -1189,3 +1209,49 @@ Argument: None
 Adds a bonus when the character makes concentration checks to maintain a spell, such as with Bladesong.\
 Argument: Saving throw bonus
 
+### Ability Actions
+
+The following is a brief description of every type of ability action and what they do:
+- **damage**: Deals the amount of damage of a specified type or types
+- **idamage**: Deals the amount of damage of a specified type or types and subtracts it from the target's maximum hit points
+- **lifesteal**: Deals the amount of damage of a specified type or types and heals the actor for the amount of damage dealt
+- **ilifesteal**: Deals the amount of damage of a specified type or types, heals the actor for the amount of damage dealt, and subtracts it from the target's maximum hit points
+- **halfsteal**: Deals the amount of damage of a specified type or types and heals the actor for half the amount of damage dealt
+- **ihalfsteal**: Deals the amount of damage of a specified type or types, heals the actor for half the amount of damage dealt, and subtracts it from the target's maximum hit points
+- **soulharvest**: Deals the amount of damage of a specified type or types and gives the actor temporary hit points equal to amount of damage dealt
+- **isoulharvest**: Deals the amount of damage of a specified type or types, gives the actor temporary hit points equal to amount of damage dealt, and subtracts it from the target's maximum hit points
+- **heal**: Heals the target for the amount
+- **temphp**: Grants the target an amount of temporary hit points
+- **kill**: Instantly kills the target
+- **cc**: Attaches a text label to the target that displays at the start of each of its turns, if this is a recognized status condition, the app will automatically enforce any rules associated with it. The recognized status conditions are blind, paralysis, petrification, restrain, prestrain, grapple, stun, sleep, unconscious, invisibility, greaterinvisibility, fear, poison, and incapacitate
+- **ccsave**: Same as cc except the target can make a saving throw to remove the effect at the specified time
+- **ccsave3**: Same as ccsave except the target must make the saving throw three times before the effect is removed, failing three times instead makes the effect permanent
+- **buff**: Buff the specificied stat by an amount
+- **debuff**: Debuffs the specified stat by an amount
+- **drain**: Removes an amount of a specified stat from the target and grants it to the actor
+- **move**: Increases move speed, decreases move speed, or grants a new type a movement such as flying
+- **immobilize**: Sets speed to 0
+- **grapple**: Grapples the target and sets the escape DC
+- **attack**: Makes the specified weapon attack on the target
+- **summon**: Summons a specified number of the given creature, the creatures can also be chosen at the time of summoning
+- **immunity**: Gives immunity from the given types to the target
+- **mc**: Mind controls the target, making a player a creature and a creature a player
+- **ss**: Shapeshifts the target into the given creature, the creature can also be chosen at the time of the effect
+- **dot**: Applies a damage-over-time effect on the target
+- **wound**: Applies a special damage-over-time effect that deals type-less damage, can stack with more applications, can be healed with a medicine check using an action, and is removed via any healing
+- **resist**: Gives resistance from the given types to the target
+- **vulnerability**: Gives vulnerability to the given types to the target
+- **adv**: Gives advantage on rolls of the given types to the target
+- **dis**: Gives disadvantage on rolls of the given types to the target
+- **react**: Makes the target unable to use reactions
+- **prone**: Knocks the target prone
+- **misc**: Adds or edits a [misc stat](#misc-data) with the given argument to the target
+- **bonusattack**: Gives the target another attack
+- **use**: Uses the given ability on the same target
+- **useon**: Uses the given ability on a new set of targets
+- **onhit**: Adds the given ability as on on-hit ability to the target
+- **magicweapon**: Applies bonuses and magical weapons for the Magic Weapon spell
+- **magicweapons**: Applies the Magic Weapon spell to all weapons
+- **msg**: Displays the given message which can also display the name of the actor and target
+- **script**: Runs the given script on the target
+- **addtarget**: Adds a number of new targets for the current ability

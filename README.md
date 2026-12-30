@@ -148,6 +148,13 @@ Ability Data contains all information the app needs about an ability. Abilties c
 
 ### Lair Data
 
+Lair Data contains all information the app needs about a creature's lair if it has one. To declare that a creature has a lair, give the misc stat [lair](#lair) in Creature Data, then define the lair in Lair Data using the creature's name as the lair owner. When a creature with a lair is added to an enocunter, the user can optionally add the lair, which will add the lair at initiative 20 with all of its appropriate abiities which can be executed with the [use command](#use). These are the fields required to be defined:
+- **Owner**: The creature this lair belongs to.
+- **CR Mod**: The change in challenge rating that should occur to the owner when this lair is active.
+- **Abilities Info**: - The string of text that will be displayed when using the [abilities command](#abilities) giving an overview of all abilities the lair has.
+- **Use Abilities**: Any spells or abilities the lair can utilize, used with the [use command](#use). The data for these abilities is pulled from [Ability Data](#ability-data) by default, but any part of its data can be overwritten here.
+- **Regional Effects**: A description of the regional effects cause by the lair, which will be displayed when the lair is created. Does not provide any function within the app.
+
 ### Bookmark Data
 
 ### Spell List Data

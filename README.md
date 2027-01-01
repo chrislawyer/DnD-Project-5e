@@ -181,6 +181,10 @@ Spell List Data contains all information the app needs to display which classes 
 
 ### Class Data
 
+Class Data contains all information the app needs to roll on a random table using the [random command](#random). Some of the tables here are also used in [random loot generation](#random-loot-generation) such as enchantments and spell scrolls. Any text enclosed in [] will be read as a class that should be randomly rolled then replaced in line. For example, if we wanted to generate a random npc using their gender, race, and alignment, we could set up a table with a single field "[gender] [race] [alignment]" and, assuming these 3 random tables are defined, executing the `random npc` command would generate an npc with a random gender, race, and alignment all at once. These are the fields required to be defined:
+- **Class**: The name of the table to be referenced when executing the [random command](#random).
+- **Instances**: This can cover an unlimited number of rows. Each field is an item that can be rolled when randomized. Adding duplicates of the same item will allow the randomization to be weighted.
+
 ### Armor Data
 
 ### Weapon Data
@@ -262,7 +266,7 @@ Using the [open command](#open), it is possible to search for any bookmark that 
 
 ## Rolling on Custom Random Tables
 
-The [random command](#random) will return a random item from the given list "Class Data.csv". There are currently 120 random tables ranging from NPCs traits, urban encounters, taverns, and traps to various loot items such as enchantments, potions, gems, ans valuable art pieces. For example, `random feat` will return a random feat and `random spell5` will return a random 5th level spell. The loot system and a number of other commands that generate various random things make heavy use of the lists in this file. 
+The [random command](#random) will return a random item from the given list in [Class Data.csv](#class-data). There are currently 120 random tables ranging from NPCs traits, urban encounters, taverns, and traps to various loot items such as enchantments, potions, gems, ans valuable art pieces. For example, `random feat` will return a random feat and `random spell5` will return a random 5th level spell. The loot system and a number of other commands that generate various random things make heavy use of the lists in this file. 
 
 ## Casino Overview
 

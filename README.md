@@ -157,6 +157,13 @@ Lair Data contains all information the app needs about a creature's lair if it h
 
 ### Bookmark Data
 
+Bookmark Data contains all information the app needs to [open a bookmark](#opening-a-bookmark) with the [open command](#open). These are the fields required to be defined:
+- **Page**: The page number of the bookmark.
+- **Name**: The name of the bookmark.
+- **Type**: The type of the bookmark such as spell, creature, or feat.
+- **File**: The abbreviation of the sourcebook where the bookmark is found, such as 'phb' for 'Player's Hanbook' or 'mm' for 'Monster Manual'.
+- **Extra**: Any extra tags associated with the bookmark that can be used to help search for it such as spell school for spells or item rarity for items.
+
 ### Spell List Data
 
 ### Class Data
@@ -238,7 +245,7 @@ Example 3: If we want to cast the firebolt spell with disadvantage and we have a
 
 ## Opening a Bookmark
 
-Using the [open command](#open), it is possible to search for any bookmark that has been defined in "Bookmark Data.csv" which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.
+Using the [open command](#open), it is possible to search for any bookmark that has been defined in [Bookmark Data.csv](#bookmark-data) which will open the bookmark's source PDF to the page specified. This command requires Adobe Acrobat Reader to be installed on your machine, as well as your own digital copies of the PDFs. There are currently over 2000 bookmarks covering every class, subclass, spell, feat, creature, item, race, and other important sections across 16 different PDFs. For example, typing the command `open skeleton` will open the monster manual to the page where the skeleton's stat block resides. Additionally, each bookmark contains data that includes its type, sourcebook, or any other relavant categorizations relating to its type such as spell school for spells, item rarity for items, or source class for subclasses. For instance, the command `open ,item,veryrare` will present a list of every very rare item and give the option to open the PDF page of any of them.
 
 ## Rolling on Custom Random Tables
 

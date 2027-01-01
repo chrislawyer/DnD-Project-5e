@@ -166,6 +166,19 @@ Bookmark Data contains all information the app needs to [open a bookmark](#openi
 
 ### Spell List Data
 
+Spell List Data contains all information the app needs to display which classes and subclasses have access to a spell with the [spell command](#spell) and to display spell lists for a given class or subclass using the [spelllist command](#spelllist). These are the fields required to be defined:
+**Class**: The class, subclass, or feat required to gain access to the spells. All subclasses should be enclosed in parenthesis after their class so a Trickery Domain cleric should have "cleric (trickery)" written in this field.
+**Level 0**: A list of all cantrips this class can cast if any.
+**Level 1**: A list of all 1st level spells this class can cast if any.
+**Level 2**: A list of all 2nd level spells this class can cast if any.
+**Level 3**: A list of all 3rd level spells this class can cast if any.
+**Level 4**: A list of all 4th level spells this class can cast if any.
+**Level 5**: A list of all 5th level spells this class can cast if any.
+**Level 6**: A list of all 6th level spells this class can cast if any.
+**Level 7**: A list of all 7th level spells this class can cast if any.
+**Level 8**: A list of all 8th level spells this class can cast if any.
+**Level 9**: A list of all 9th level spells this class can cast if any.
+
 ### Class Data
 
 ### Armor Data
@@ -348,7 +361,7 @@ Usage: h/help ([command])\
 Note: variables are enclosed in square breackets i.e. [command] and optional arguments are given in parenthesis i.e. ([command])
 
 #### spell
-Displays information on the given spell, pulled from the ability data table\
+Displays information on the given spell, pulled from the ability data and spell list data tables\
 Usage: spell [spell name]
 
 #### spelllist

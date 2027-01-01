@@ -187,6 +187,17 @@ Class Data contains all information the app needs to roll on a random table usin
 
 ### Armor Data
 
+Armor Data contains all information the app needs about every armor. This data is used in [random loot generation](#random-loot-generation) whenever an armor is generated as well as for displaying information about a given armor using the [info command](#info). These are the fields required to be defined:
+- **Name**: The name of the armor.
+- **Base AC**: The amount of AC the armor gives before adding bonus from dexterity, 10 if none.
+- **AC Mod**: A description of how dexterity bonus modifies the AC of the armor such as "+Dex" for light armors and "+Dex(max 2)" for medium armors.
+- **Class**: A type of armor it is categorized as such as robe, light, medium, or heavy. This is also used to select the correct type of random enchantment if this armor is generated with one.
+- **Value**: The cost in gold of the armor.
+- **Str Req**: The strength requirement of the armor to prevent a 10 movement speed penalty.
+- **Stealth**: "Disadvantage" should be in this field if this armor imposes disadvantage on stealth checks.
+- **Min Level**: The minimum average level the party must be for this armor to appear as random loot or in shops.
+- **Max Level**: The maximum average level the party can be before this armor no longer appears as random loot or in shops.
+
 ### Weapon Data
 
 ### Loot Data
